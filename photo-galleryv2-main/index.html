@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="css/gallery.css" />
+    <script src="js/gallery.js"></script>
+  </head>
+  <body>
+    <h1>🖼️ My Photo Gallery</h1>
+    <p class="subtitle">Hover or tab through the images below</p>
+
+    <div class="gallery-container">
+      <div id="image">
+        <span>Hover over an image below to display here.</span>
+      </div>
+
+      <div class="preview-container">
+        <img
+          class="preview"
+          alt="Tanger"
+          src="Tanger.jpg"
+          onmouseover="upDate(this)"
+          onmouseout="unDo()"
+        />
+
+        <img
+          class="preview"
+          alt="Rabat"
+          src="Rabat.jpg"
+          onmouseover="upDate(this)"
+          onmouseout="unDo()"
+        />
+
+        <img
+          class="preview"
+          alt="Ifrane"
+          src="Ifrane.jpg"
+          onmouseover="upDate(this)"
+          onmouseout="unDo()"
+        />
+
+        <img
+          class="preview"
+          alt="Sahara"
+          src="sahara.jpg"
+          onmouseover="upDate(this)"
+          onmouseout="unDo()"
+        />
+
+        <img
+          class="preview"
+          alt="Marrakech"
+          src="Marrakech.jpg"
+          onmouseover="upDate(this)"
+          onmouseout="unDo()"
+        />
+
+        <img
+          class="preview"
+          alt="Toubkal"
+          src="Toubkal.jpg"
+          onmouseover="upDate(this)"
+          onmouseout="unDo()"
+        />
+      </div>
+    </div>
+  </body>
+</html>
